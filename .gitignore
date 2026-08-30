@@ -1,0 +1,24 @@
+# Instructions
+instructions.sh
+instruction.sh
+
+# Sensitive Config Files
+.env
+.ini*
+config.yaml
+config.yml
+config.json
+config.php
+secrets.yaml
+secrets.yml
+secrets.json
+secrets.php
+
+# Node Modules
+NODE_MODULES/
+
+# IDE/Editor Files
+.vscode/
+
+# .htaccess
+.htaccess*
