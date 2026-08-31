@@ -36,5 +36,21 @@ airline.
 - Booking System
 - Login System (Using SQLite)
 
+## Languages
+- HTML
+- CSS
+- JavaScript
+- PHP
+
+## Database
+- JSON
+- SQLite
+
 ## License
 This is licensed under the [Apache 2.0 License](LICENSE)
+
+## Credits
+> Credits to the authors of the pictures.
+
+## Warning
+> We do not own the Singapore Airlines Trademark, we are a roleplay airline and do not mean to copy the brand.
