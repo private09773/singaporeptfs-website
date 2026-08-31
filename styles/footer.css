@@ -1,0 +1,43 @@
+/* footer.css */
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 2.5rem;
+  padding-inline: 2rem;
+  background-color: #080C5A;
+  border-top: 2px solid #F2A900;
+  font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+footer img {
+  height: 32px;
+  width: auto;
+  margin-bottom: 0.5rem;
+}
+
+footer p {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.85rem;
+}
+
+footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+footer nav a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: color 0.15s ease;
+}
+
+footer nav a:hover {
+  color: #F2A900;
+}

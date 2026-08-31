@@ -3,6 +3,7 @@ instructions.sh
 instruction.sh
 
 # Sensitive Config Files
+bot/.env
 .env
 .ini*
 config.yaml
@@ -16,9 +17,20 @@ secrets.php
 
 # Node Modules
 NODE_MODULES/
+bot/node_modules/
 
 # IDE/Editor Files
 .vscode/
 
 # .htaccess
 .htaccess*
+
+# Dashboard Script
+scripts/dashboard-script.js
+
+# data/
+database/
+data/
+
+# Session Status
+backend/session-status.php

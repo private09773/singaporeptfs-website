@@ -1,0 +1,51 @@
+/* hero.css */
+.hero {
+  background: linear-gradient(135deg, #080C5A 0%, #050733 100%);
+  text-align: center;
+  padding-top: 3rem;
+  padding-bottom: 0;
+}
+
+.hero h1 {
+  font-family: 'Inter', Arial, Helvetica, sans-serif;
+  color: #FFFFFF;
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.hero p {
+  font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+.hero .hero-banner {
+  width: 100%;
+  display: block;
+}
+
+.hero .cta {
+  position: relative;
+  margin-top: -32px;
+  padding-bottom: 3rem;
+}
+
+.hero .cta button {
+  background-color: #F2A900;
+  color: #080C5A;
+  border: none;
+  padding: 0.9em 2.2em;
+  font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.hero .cta button:hover {
+  background-color: #D69400;
+  transform: translateY(-1px);
+}

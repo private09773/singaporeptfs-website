@@ -1,0 +1,55 @@
+/* quick-links.css */
+.quick-links {
+  max-width: 720px;
+  margin: 2rem auto;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.quick-links h2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to right, #080C5A 0%, #12185E 100%);
+  color: #FFFFFF;
+  font-family: 'Inter', Arial, Helvetica, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 1.5rem 2rem;
+}
+
+.quick-links h2::after {
+  content: "\276F";
+  font-size: 1.2rem;
+  color: #FFFFFF;
+}
+
+.quick-link-button {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background-color: #E1E5EA;
+}
+
+.quick-link-button a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 130px;
+  background-color: #FFFFFF;
+  font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #080C5A;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.quick-link-button a:hover {
+  background-color: #F5F6F8;
+}
