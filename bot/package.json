@@ -1,0 +1,14 @@
+{
+  "name": "singaporeptfs-flight-bot",
+  "version": "1.0.0",
+  "description": "Reads flight table posts from a Discord channel and syncs them to database/flights.json",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  }
+}
